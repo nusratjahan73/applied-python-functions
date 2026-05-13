@@ -1,0 +1,91 @@
+patient_name,patient_id,consent_signed,risk_score,symptom1,symptom2,symptom3,symptom4,symptom5,term_name,year
+Amir Patel,53872,TRUE,3.15,dizziness,headache,fatigue,sore throat,fever,Summer,2024
+Emma Brown,26478,TRUE,3.26,back pain,fatigue,back pain,back pain,nausea,Spring,2026
+Olivia Nguyen,65318,TRUE,4.79,nausea,fatigue,runny nose,back pain,sore throat,Fall,2025
+Emma Lee,74644,FALSE,3.83,back pain,fever,stomach ache,headache,back pain,Spring,2024
+Sofia Garcia,57882,TRUE,1.45,runny nose,stomach ache,sore throat,cough,back pain,Winter,2025
+Olivia Martin,49282,TRUE,2.6,fatigue,sore throat,dizziness,stomach ache,headache,Winter,2024
+Amir Wilson,50738,TRUE,3.15,stomach ache,runny nose,fatigue,stomach ache,nausea,Summer,2025
+Liam Garcia,77526,TRUE,1.14,fever,dizziness,fever,fever,headache,Winter,2024
+Ethan Smith,56163,TRUE,3.23,sore throat,runny nose,fever,nausea,headache,Spring,2026
+Liam Nguyen,68066,TRUE,2.87,back pain,headache,dizziness,headache,dizziness,Winter,2024
+Noah Brown,16645,TRUE,2.6,back pain,cough,fever,headache,cough,Spring,2026
+Liam Chen,85629,TRUE,4.2,fatigue,headache,back pain,dizziness,dizziness,Summer,2025
+Liam Nguyen,40678,TRUE,1.08,dizziness,back pain,headache,stomach ache,dizziness,Spring,2024
+Noah Johnson,44911,FALSE,3.41,nausea,cough,cough,headache,back pain,Spring,2026
+Ethan Brown,16150,TRUE,3.94,fatigue,fatigue,nausea,sore throat,nausea,Winter,2026
+Mia Lee,95514,TRUE,2.52,cough,fatigue,fever,fever,headache,Summer,2026
+Noah Patel,17083,TRUE,4.9,fatigue,nausea,nausea,sore throat,stomach ache,Fall,2024
+Liam Smith,12573,TRUE,3.8,runny nose,back pain,dizziness,headache,fever,Winter,2026
+Amir Brown,84532,TRUE,4.66,stomach ache,sore throat,sore throat,fatigue,runny nose,Winter,2025
+Mia Wilson,88411,TRUE,1.04,fatigue,stomach ache,sore throat,fever,headache,Winter,2026
+Mia Martin,69052,FALSE,2.62,stomach ache,sore throat,back pain,fever,stomach ache,Spring,2025
+Emma Johnson,88617,TRUE,4.35,fever,sore throat,headache,cough,nausea,Summer,2024
+Ethan Nguyen,14853,TRUE,2.94,dizziness,back pain,cough,sore throat,fever,Spring,2026
+Noah Wilson,42921,TRUE,2.38,fatigue,cough,cough,fatigue,headache,Fall,2024
+Ethan Johnson,55186,TRUE,1.01,headache,stomach ache,back pain,runny nose,stomach ache,Summer,2025
+Ava Chen,46408,TRUE,1.74,sore throat,fever,cough,nausea,headache,Spring,2026
+Olivia Garcia,80855,TRUE,2.96,back pain,nausea,headache,dizziness,nausea,Summer,2026
+Ava Martin,97833,TRUE,4.66,runny nose,stomach ache,runny nose,runny nose,dizziness,Spring,2026
+Noah Martin,16737,TRUE,1.22,nausea,dizziness,stomach ache,cough,back pain,Summer,2025
+Noah Johnson,12983,TRUE,2.62,runny nose,dizziness,headache,back pain,cough,Summer,2026
+Noah Smith,89273,FALSE,2.67,back pain,headache,fatigue,sore throat,stomach ache,Summer,2025
+Emma Smith,71916,TRUE,2.92,fever,dizziness,fever,cough,dizziness,Fall,2026
+Mia Smith,42733,TRUE,2.87,stomach ache,runny nose,stomach ache,dizziness,fatigue,Fall,2025
+Ava Patel,45400,TRUE,2.57,fever,fatigue,fever,nausea,stomach ache,Fall,2026
+Lucas Nguyen,39757,TRUE,1.67,runny nose,nausea,nausea,sore throat,dizziness,Fall,2026
+Amir Brown,92856,TRUE,4.12,back pain,fatigue,sore throat,nausea,cough,Spring,2024
+Liam Lee,28297,TRUE,2.04,nausea,sore throat,dizziness,headache,stomach ache,Summer,2025
+Olivia Nguyen,43660,TRUE,3.37,fever,headache,back pain,cough,cough,Spring,2024
+Liam Wilson,98801,FALSE,4.24,fever,stomach ache,back pain,cough,stomach ache,Fall,2024
+Mia Chen,51873,TRUE,1.88,nausea,fever,back pain,sore throat,back pain,Winter,2024
+Liam Nguyen,21303,TRUE,3.26,headache,fever,back pain,cough,runny nose,Winter,2024
+Sofia Wilson,36292,TRUE,3.47,sore throat,back pain,cough,back pain,headache,Spring,2026
+Amir Chen,12719,TRUE,3.97,nausea,runny nose,stomach ache,cough,dizziness,Summer,2025
+Sofia Smith,41966,TRUE,1.04,fatigue,fever,dizziness,fever,headache,Winter,2026
+Noah Patel,15084,TRUE,1.7,sore throat,cough,dizziness,runny nose,stomach ache,Fall,2025
+Olivia Smith,30953,TRUE,4.41,fatigue,headache,sore throat,headache,runny nose,Spring,2026
+Olivia Johnson,37082,TRUE,2.78,fatigue,cough,fatigue,dizziness,headache,Spring,2025
+Ethan Lee,60975,TRUE,3.72,fatigue,headache,cough,stomach ache,dizziness,Spring,2026
+Emma Garcia,73416,TRUE,2.25,cough,headache,back pain,nausea,nausea,Spring,2025
+Noah Nguyen,31563,TRUE,4.47,fever,cough,headache,stomach ache,back pain,Winter,2026
+Lucas Chen,62098,TRUE,2.85,fever,fatigue,dizziness,cough,nausea,Spring,2025
+Olivia Wilson,15109,TRUE,3.36,dizziness,headache,fatigue,fatigue,stomach ache,Fall,2026
+Olivia Wilson,74288,FALSE,4.63,headache,back pain,nausea,fever,fever,Summer,2025
+Olivia Garcia,58787,TRUE,4.1,cough,back pain,stomach ache,headache,stomach ache,Spring,2024
+Emma Chen,60069,TRUE,4.91,fever,headache,headache,stomach ache,headache,Spring,2025
+Ava Nguyen,81626,TRUE,4.58,runny nose,fever,fever,runny nose,dizziness,Winter,2025
+Lucas Brown,13389,TRUE,3.45,stomach ache,dizziness,stomach ache,fever,back pain,Summer,2026
+Amir Johnson,66446,TRUE,3.93,fatigue,fatigue,sore throat,runny nose,sore throat,Summer,2025
+Liam Martin,62579,TRUE,4.49,sore throat,dizziness,stomach ache,cough,runny nose,Winter,2026
+Olivia Patel,12920,TRUE,1.33,cough,fever,sore throat,fever,cough,Summer,2026
+Amir Nguyen,84131,TRUE,3.94,sore throat,headache,dizziness,headache,nausea,Spring,2025
+Mia Brown,32015,TRUE,3.39,headache,cough,stomach ache,fatigue,runny nose,Fall,2025
+Olivia Johnson,58364,TRUE,4.34,dizziness,runny nose,cough,cough,runny nose,Winter,2026
+Noah Martin,36916,FALSE,2.97,runny nose,back pain,fatigue,dizziness,runny nose,Spring,2025
+Ethan Garcia,71272,FALSE,2.03,back pain,dizziness,stomach ache,fatigue,fever,Winter,2024
+Amir Johnson,43397,TRUE,3.08,headache,back pain,back pain,fatigue,dizziness,Spring,2025
+Ava Wilson,92495,TRUE,2.52,stomach ache,headache,nausea,fatigue,back pain,Summer,2024
+Lucas Garcia,10619,TRUE,1.14,nausea,nausea,headache,headache,back pain,Spring,2025
+Ethan Johnson,96213,TRUE,1.35,stomach ache,nausea,fatigue,runny nose,headache,Winter,2024
+Lucas Brown,55272,TRUE,4.47,cough,runny nose,fatigue,nausea,fever,Summer,2026
+Emma Brown,53753,TRUE,1.65,fever,dizziness,sore throat,fatigue,dizziness,Winter,2024
+Noah Smith,57414,FALSE,2.5,dizziness,back pain,sore throat,nausea,sore throat,Spring,2025
+Ava Nguyen,47208,TRUE,3.71,fever,headache,runny nose,back pain,back pain,Summer,2026
+Noah Garcia,15704,FALSE,4.97,nausea,nausea,stomach ache,runny nose,fever,Winter,2024
+Emma Garcia,14114,FALSE,4.05,nausea,stomach ache,fatigue,fever,sore throat,Winter,2026
+Sofia Patel,13726,TRUE,3.44,cough,headache,back pain,sore throat,dizziness,Summer,2024
+Liam Garcia,73449,TRUE,1.67,cough,stomach ache,headache,headache,headache,Spring,2025
+Lucas Brown,41348,FALSE,1.44,fever,stomach ache,cough,nausea,runny nose,Winter,2025
+Mia Martin,74106,TRUE,3.59,nausea,fatigue,dizziness,sore throat,fever,Fall,2026
+Olivia Johnson,56881,TRUE,3.47,stomach ache,fatigue,cough,fatigue,nausea,Winter,2025
+Noah Smith,53596,TRUE,1.49,cough,back pain,runny nose,fatigue,fever,Summer,2026
+Amir Chen,34611,TRUE,1.35,runny nose,dizziness,dizziness,back pain,headache,Spring,2024
+Mia Garcia,19435,TRUE,1.85,back pain,runny nose,dizziness,sore throat,sore throat,Spring,2025
+Amir Patel,65826,FALSE,3.69,stomach ache,runny nose,back pain,back pain,headache,Winter,2025
+Noah Patel,74174,TRUE,4.48,cough,fatigue,runny nose,headache,dizziness,Winter,2026
+Ethan Chen,84696,TRUE,3.38,nausea,headache,sore throat,nausea,cough,Spring,2024
+Liam Chen,42117,TRUE,3.9,fever,cough,dizziness,nausea,fever,Summer,2026
+Amir Martin,49532,TRUE,1.34,back pain,cough,fatigue,runny nose,sore throat,Winter,2026
+Ethan Lee,82240,FALSE,3.68,stomach ache,back pain,headache,sore throat,stomach ache,Fall,2026
+Liam Garcia,55113,TRUE,3.68,nausea,back pain,sore throat,back pain,fever,Summer,2025
